@@ -1,0 +1,2 @@
+Esta solução foi desenvolvida para funcionar em qualquer LLM moderno (Claude, ChatGPT, Gemini ou Claude Code). Basta fornecer o conteúdo de PROMPT.md juntamente com um dataset CSV para gerar automaticamente o relatório.
+Coloque o CSV na pasta datasets e envie o prompt para o ChatGPT.
